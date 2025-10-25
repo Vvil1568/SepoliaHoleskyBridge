@@ -1,0 +1,16 @@
+(base) goodbird@DESKTOP-0PC2FI8:~/web3/my-bridge$ npx hardhat run scripts/deploy.ts --network sepolia
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+Развертывание контрактов с аккаунта: 0xbb957Dc1Dff49E8A7B6797f4A26eAb7BBA4241E0
+Контракт VviToken развернут по адресу: 0x44A3A612f568f8909b0a5C5c434Df2f536503d29
+Контракт Bridge развернут по адресу: 0x921ac227c876EEE0a3dDf6FF99627eC17fEaCf3e
+Передача прав владения токеном контракту моста...
+Права успешно переданы!
+(base) goodbird@DESKTOP-0PC2FI8:~/web3/my-bridge$ npx hardhat run scripts/deploy.ts --network holesky
+[dotenv@17.2.3] injecting env (3) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+Развертывание контрактов с аккаунта: 0xbb957Dc1Dff49E8A7B6797f4A26eAb7BBA4241E0
+Контракт VviToken развернут по адресу: 0xc3E8C5C1024C485386273c1e618594b6c59F4CCe
+Контракт Bridge развернут по адресу: 0x57F1c8f2241253353Bc50edb0c4b0bcD85090dCC
+Передача прав владения токеном контракту моста...
+Права успешно переданы!
